@@ -2,7 +2,9 @@
 
 **Cloud and ML systems engineer.** I work on making large compute (cloud clusters, GPU fleets) cheaper, safer to change, and harder to break. M.S. in Artificial Intelligence. Dallas–Fort Worth, Texas.
 
-Email: [prawal.pokharel7@gmail.com](mailto:prawal.pokharel7@gmail.com) · LinkedIn: [linkedin.com/in/prawal-pokharel-1053a0234](https://www.linkedin.com/in/prawal-pokharel-1053a0234) · ORCID: [0009-0009-6997-6160](https://orcid.org/0009-0009-6997-6160)
+Email: [prawal.pokharel7@gmail.com](mailto:prawal.pokharel7@gmail.com) 
+LinkedIn: [linkedin.com/in/prawal-pokharel-1053a0234](https://www.linkedin.com/in/prawal-pokharel-1053a0234) 
+ORCID: [0009-0009-6997-6160](https://orcid.org/0009-0009-6997-6160)
 
 ## About
 
