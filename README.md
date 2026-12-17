@@ -37,6 +37,30 @@ Four contributions I'm proud of:
 
 I'm under contract with **Taylor & Francis** for *Bugs, Benchmarks, and Breakthroughs: Real-World Lessons from Open-Source Engineering*. The book covers what I've learned shipping fixes and features into real open-source projects.
 
+## Published Python Packages
+
+I maintain seven MIT-licensed Python packages for cloud infrastructure,
+AI benchmark reliability, research reproducibility, and DevOps automation.
+
+| **cheatsuite** | Audits AI benchmark tasks for reward-hacking vulnerabilities. | [GitHub](https://github.com/prawalpokharel/cheatsuite) · [PyPI](https://pypi.org/project/cheatsuite/) |
+| **stalenum** | Detects outdated numerical claims in Jupyter notebooks by comparing prose with computed results. | [GitHub](https://github.com/prawalpokharel/stalenum) · [PyPI](https://pypi.org/project/stalenum/) |
+| **envdelta** | Compares environment configurations across local files, AWS and Kubernetes without exposing secrets by default. | [GitHub](https://github.com/prawalpokharel/envdiff) · [PyPI](https://pypi.org/project/envdelta/) |
+| **awhat** | Identifies AWS resources from IP addresses, hostnames, ARNs and resource IDs. | [GitHub](https://github.com/prawalpokharel/awhat) · [PyPI](https://pypi.org/project/awhat/) |
+| **whodid** | Git blame for cloud infrastructure: identifies who changed a resource, when and how across AWS, Azure and GCP. | [GitHub](https://github.com/prawalpokharel/whodid) · [PyPI](https://pypi.org/project/whodid/) |
+| **expiring** | Proactively monitors certificate, domain, access key and Kubernetes TLS secret expiration. | [GitHub](https://github.com/prawalpokharel/expiring) · [PyPI](https://pypi.org/project/expiring/) |
+| **logboil** | Reduces large log files into distinct message patterns, prioritizing rare events. Zero third-party dependencies. | [GitHub](https://github.com/prawalpokharel/logboil) · [PyPI](https://pypi.org/project/logboil/) |
+
+### Install All Packages
+
+Requires Python 3.11 or newer. An activated virtual environment is recommended.
+
+```bash
+python -m pip install cheatsuite "stalenum[exec]" "envdelta[aws]" awhat "whodid[aws]" "expiring[aws]" logboil
+```
+
+All seven projects are open source under the MIT license.
+Contributions, bug reports, and feature requests are welcome.
+
 ## Tools
 
 **Languages:** Python, Java, TypeScript, SQL
