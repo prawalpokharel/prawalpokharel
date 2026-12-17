@@ -42,6 +42,8 @@ I'm under contract with **Taylor & Francis** for *Bugs, Benchmarks, and Breakthr
 I maintain seven MIT-licensed Python packages for cloud infrastructure,
 AI benchmark reliability, research reproducibility, and DevOps automation.
 
+| Package | Description | Links |
+| :--- | :--- | :--- |
 | **cheatsuite** | Audits AI benchmark tasks for reward-hacking vulnerabilities. | [GitHub](https://github.com/prawalpokharel/cheatsuite) · [PyPI](https://pypi.org/project/cheatsuite/) |
 | **stalenum** | Detects outdated numerical claims in Jupyter notebooks by comparing prose with computed results. | [GitHub](https://github.com/prawalpokharel/stalenum) · [PyPI](https://pypi.org/project/stalenum/) |
 | **envdelta** | Compares environment configurations across local files, AWS and Kubernetes without exposing secrets by default. | [GitHub](https://github.com/prawalpokharel/envdiff) · [PyPI](https://pypi.org/project/envdelta/) |
@@ -49,6 +51,7 @@ AI benchmark reliability, research reproducibility, and DevOps automation.
 | **whodid** | Git blame for cloud infrastructure: identifies who changed a resource, when and how across AWS, Azure and GCP. | [GitHub](https://github.com/prawalpokharel/whodid) · [PyPI](https://pypi.org/project/whodid/) |
 | **expiring** | Proactively monitors certificate, domain, access key and Kubernetes TLS secret expiration. | [GitHub](https://github.com/prawalpokharel/expiring) · [PyPI](https://pypi.org/project/expiring/) |
 | **logboil** | Reduces large log files into distinct message patterns, prioritizing rare events. Zero third-party dependencies. | [GitHub](https://github.com/prawalpokharel/logboil) · [PyPI](https://pypi.org/project/logboil/) |
+
 
 ### Install All Packages
 
