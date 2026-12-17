@@ -58,7 +58,7 @@ AI benchmark reliability, research reproducibility, and DevOps automation.
 Requires Python 3.11 or newer. An activated virtual environment is recommended.
 
 ```bash
-python -m pip install cheatsuite "stalenum[exec]" "envdelta[aws]" awhat "whodid[aws]" "expiring[aws]" logboil
+pip install cheatsuite stalenum envdelta awhat whodid expiring logboil
 ```
 
 All seven projects are open source under the MIT license.
